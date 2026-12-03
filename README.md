@@ -40,6 +40,6 @@ Të dhënat ruhen në shfletuesin lokal.
 Aplikacioni nuk përdor ende
 server ose bazë të dhënash SQL.
 ## Autor
-Emri dhe mbiemri i studentit
+Fjona Skura
 ## Lënda
 Inxhinieri Programesh
