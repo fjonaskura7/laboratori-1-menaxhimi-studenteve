@@ -106,3 +106,13 @@ color: #64748b;
 font-style: italic;
 margin-top: 12px;
 }
+/* Commit 09 - Mesazhet e validimit */
+#gabimi {
+    color: #b91c1c;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 10px;
+    }
+    #gabimi:empty {
+    display: none;
+    }
